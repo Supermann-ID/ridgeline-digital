@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152c4c"/><stop offset="1" stop-color="#2c5282"/></linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#497ba8"/><stop offset="1" stop-color="#234363"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 540 176 404 288 462 678 136 816 272 894 193 1200 464V630H0Z" fill="url(#ridge)" opacity=".48"/>
+  <path d="M0 584 250 520 408 572 754 356 1000 540 1200 432V630H0Z" fill="#203c61" opacity=".68"/>
+  <rect x="76" y="76" rx="18" width="82" height="82" fill="#4a90c2"/>
+  <path d="m91 139 23-34 14 16 8-10 9 28Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+  <text x="176" y="126" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#dceafd">RIDGELINE DIGITAL LLC</text>
+  <text x="76" y="273" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" fill="#fff">Practical software</text>
+  <text x="76" y="345" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" fill="#fff">and web tools.</text>
+  <text x="80" y="414" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#dceafd">Built to help people in their everyday work.</text>
+  <text x="80" y="552" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" fill="#dceafd">RIDGELINEDIGITALLLC.COM</text>
+</svg>
